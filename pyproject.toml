@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipburn"
+version = "0.1.0"
+description = "For Indonesian paid clippers: raw video -> vertical 9:16 clip with word-level captions + headline band, plus a campaign brief-checker before posting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hapiar" }]
+keywords = ["video", "captions", "subtitles", "whisper", "ffmpeg", "tiktok", "shorts", "reels", "clipper", "indonesia", "brief-checker"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = []
+
+[project.optional-dependencies]
+whisper = ["faster-whisper>=1.0", "numpy"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+clipburn = "clipburn.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/hapiarp/clipburn"
+Issues = "https://github.com/hapiarp/clipburn/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
