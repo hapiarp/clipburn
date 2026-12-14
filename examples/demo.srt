@@ -1,0 +1,7 @@
+1
+00:00:00,200 --> 00:00:02,800
+this raw video has no captions
+
+2
+00:00:05,200 --> 00:00:07,800
+clipburn burns them in vertical
