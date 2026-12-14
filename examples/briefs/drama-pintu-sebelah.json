@@ -1,0 +1,13 @@
+{
+  "name": "drama-pintu-sebelah",
+  "description": "Example brief for a Facebook Reels AI-drama page with a fixed five-hashtag caption rule. Editable example, not official.",
+  "aspect_ratio": "9:16",
+  "required_hashtags": [
+    "#fbpro",
+    "#jangkauanluas",
+    "#fyp",
+    "#reelsfb",
+    "#dramarumahtangga"
+  ],
+  "max_hashtags": 5
+}

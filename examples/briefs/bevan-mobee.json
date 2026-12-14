@@ -1,0 +1,28 @@
+{
+  "name": "bevan-mobee",
+  "description": "Example brief shaped like a Konten.com paid-clipping campaign (Mobee collab). Editable example, not an official platform rule.",
+  "duration_min_s": 15,
+  "duration_max_s": 120,
+  "aspect_ratio": "9:16",
+  "required_hashtags": [
+    "#Mobee",
+    "#deversifikasiaset",
+    "#Belisahamus",
+    "#mobeeclips"
+  ],
+  "required_words": [
+    "Mobee"
+  ],
+  "forbidden_words": [
+    "triliun",
+    "500T",
+    "pasti profit",
+    "jamin profit",
+    "dijamin untung",
+    "pasti untung",
+    "guaranteed profit"
+  ],
+  "forbidden_mentions": [
+    "@bevanpramudt"
+  ]
+}
